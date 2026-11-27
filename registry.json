@@ -1,7 +1,7 @@
 {
   "format": "pv-registry-1",
-  "rev": 3,
-  "updated": "2026-11-01",
+  "rev": 4,
+  "updated": "2026-11-27",
   "lands": [
     { "id": 0, "code": "PVR", "name": "The Realm of Prospect Valley", "status": "open" },
     { "id": 1, "code": "GIZ", "name": "Giza", "wonder": "Great Pyramid", "status": "building",
@@ -24,6 +24,12 @@
     { "wid": 201, "code": "GARDEN", "name": "The Celestial Garden", "kind": "garden",
       "vrc": "", "status": "building", "plat": "PAI", "biome": "heaven", "lv": [1, 100],
       "wires": true, "market": false, "listing": [1, 4] },
+    { "wid": 207, "code": "S-07", "name": "Prospect Valley Arcade · Members' Club", "kind": "arcade",
+      "vrc": "", "status": "planned", "plat": "PAI", "lv": [1, 100], "wires": false, "market": false },
+    { "wid": 208, "code": "S-08", "name": "Prospect Valley 2099", "kind": "story", "era": "future",
+      "vrc": "", "status": "planned", "plat": "PAI", "biome": "city", "lv": [1, 100], "wires": false, "market": false },
+    { "wid": 209, "code": "S-09", "name": "Prospect Valley Watch Party", "kind": "event", "era": "modern",
+      "vrc": "", "status": "planned", "plat": "PAI", "biome": "coast", "lv": [1, 100], "wires": false, "market": false },
     { "wid": 256, "code": "H-001", "name": "Desert Homesteads", "kind": "homestead", "lands": [1], "era": "modern",
       "vrc": "", "status": "planned", "plat": "PAI", "biome": "desert", "lv": [1, 15],
       "tmpl": ["deep-desert", "desert-edge"], "wires": true, "market": true },
@@ -38,6 +44,8 @@
       "parcels": ["J9", "L11"], "twin": { "modern": 1048 }, "wires": true, "market": false },
     { "wid": 1050, "code": "GIZ-03", "name": "Giza Town & Bazaar", "kind": "town", "land": 1, "era": "modern",
       "vrc": "wrld_4db0e6d8-fcd5-476c-9ff8-578ac41f4926", "status": "planned", "plat": "PAI", "biome": "city", "lv": [1, 15],
-      "parcels": ["N9", "P11"], "wires": false, "market": false }
+      "parcels": ["N9", "P11"], "wires": false, "market": false },
+    { "wid": 4003, "code": "E-04", "name": "Arcade test", "kind": "event",
+      "vrc": "", "status": "building", "plat": "PAI", "lv": [1, 100], "wires": false, "market": false }
   ]
 }
