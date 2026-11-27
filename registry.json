@@ -1,6 +1,6 @@
 {
   "format": "pv-registry-1",
-  "rev": 4,
+  "rev": 5,
   "updated": "2026-11-27",
   "lands": [
     { "id": 0, "code": "PVR", "name": "The Realm of Prospect Valley", "status": "open" },
@@ -46,6 +46,4 @@
       "vrc": "wrld_4db0e6d8-fcd5-476c-9ff8-578ac41f4926", "status": "planned", "plat": "PAI", "biome": "city", "lv": [1, 15],
       "parcels": ["N9", "P11"], "wires": false, "market": false },
     { "wid": 4003, "code": "E-04", "name": "Arcade test", "kind": "event",
-      "vrc": "", "status": "building", "plat": "PAI", "lv": [1, 100], "wires": false, "market": false }
-  ]
-}
+      "vrc": "wrld_55a9a9b6-676f-43de-8cc0-1d5c2f093060", "status": "live", "plat": "PAI", "lv": [1, 100], "wi
