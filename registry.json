@@ -1,6 +1,6 @@
 {
   "format": "pv-registry-1",
-  "rev": 9,
+  "rev": 10,
   "updated": "2026-12-18",
   "lands": [
     { "id": 0, "code": "PVR", "name": "The Realm of Prospect Valley", "status": "open" },
@@ -57,6 +57,8 @@
     { "wid": 4003, "code": "E-04", "name": "Arcade test", "kind": "event",
       "vrc": "wrld_55a9a9b6-676f-43de-8cc0-1d5c2f093060", "status": "live", "plat": "PAI", "lv": [1, 100], "wires": false, "market": false },
     { "wid": 4010, "code": "E-11", "name": "Silent Night Siege test", "kind": "event", "member": true,
-      "vrc": "wrld_4e9ab8ab-f2c7-4179-909e-41a59d6db8b1", "status": "live", "plat": "PAI", "lv": [1, 100], "wires": false, "market": false }
+      "vrc": "wrld_4e9ab8ab-f2c7-4179-909e-41a59d6db8b1", "status": "live", "plat": "PAI", "lv": [1, 100], "wires": false, "market": false },
+    { "wid": 4011, "code": "E-12", "name": "Valley Trials test", "kind": "game", "member": true, "mature": ["violence"],
+      "vrc": "wrld_5b5f555c-44e9-4c34-b429-6c0735412c99", "status": "live", "plat": "P", "lv": [1, 100], "wires": false, "market": false }
   ]
 }
