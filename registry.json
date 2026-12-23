@@ -1,7 +1,7 @@
 {
   "format": "pv-registry-1",
-  "rev": 10,
-  "updated": "2026-12-18",
+  "rev": 12,
+  "updated": "2026-12-23",
   "lands": [
     { "id": 0, "code": "PVR", "name": "The Realm of Prospect Valley", "status": "open" },
     { "id": 1, "code": "GIZ", "name": "Giza", "wonder": "Great Pyramid", "status": "building",
@@ -24,7 +24,7 @@
     { "wid": 201, "code": "GARDEN", "name": "The Celestial Garden", "kind": "garden",
       "vrc": "", "status": "building", "plat": "PAI", "biome": "heaven", "lv": [1, 100],
       "wires": true, "market": false, "listing": [1, 4] },
-    { "wid": 207, "code": "S-07", "name": "Prospect Valley Arcade · Members' Club", "kind": "arcade",
+    { "wid": 207, "code": "S-07", "name": "PV Arcade", "kind": "arcade",
       "vrc": "", "status": "planned", "plat": "PAI", "lv": [1, 100], "wires": false, "market": false },
     { "wid": 208, "code": "S-08", "name": "Prospect Valley 2099", "kind": "game", "member": true,
       "vrc": "", "status": "planned", "plat": "PAI", "biome": "city", "lv": [1, 100], "wires": false, "market": false },
@@ -36,7 +36,7 @@
       "blurb": "Christmas co-op for up to 4 PV Members: hold the family house against the Long Night.",
       "vrc": "", "status": "planned", "plat": "PAI", "lv": [1, 100], "wires": false, "market": false },
     { "wid": 212, "code": "S-12", "name": "Valley Trials", "kind": "game", "member": true, "mature": ["violence"],
-      "vrc": "", "status": "planned", "plat": "PAI", "lv": [1, 100], "wires": false, "market": false },
+      "vrc": "wrld_9832b561-89fc-4370-bd08-5755a6f388f4", "status": "planned", "plat": "PAI", "lv": [1, 100], "wires": false, "market": false },
     { "wid": 213, "code": "S-13", "name": "Sparta – Gates of Fire", "kind": "game", "member": true,
       "vrc": "", "status": "planned", "plat": "PAI", "lv": [1, 100], "wires": false, "market": false },
     { "wid": 256, "code": "H-001", "name": "Desert Homesteads", "kind": "homestead", "lands": [1], "era": "modern",
@@ -59,6 +59,6 @@
     { "wid": 4010, "code": "E-11", "name": "Silent Night Siege test", "kind": "event", "member": true,
       "vrc": "wrld_4e9ab8ab-f2c7-4179-909e-41a59d6db8b1", "status": "live", "plat": "PAI", "lv": [1, 100], "wires": false, "market": false },
     { "wid": 4011, "code": "E-12", "name": "Valley Trials test", "kind": "game", "member": true, "mature": ["violence"],
-      "vrc": "wrld_5b5f555c-44e9-4c34-b429-6c0735412c99", "status": "live", "plat": "P", "lv": [1, 100], "wires": false, "market": false }
+      "vrc": "wrld_5b5f555c-44e9-4c34-b429-6c0735412c99", "status": "live", "plat": "PAI", "lv": [1, 100], "wires": false, "market": false }
   ]
 }
